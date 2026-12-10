@@ -153,3 +153,8 @@ Amrit Suman Mohapatra
 
 ### Churn Analysis
 ![Churn Analysis](images/churn_analysis.png)
+
+### Dashboard Features
+- Interactive slicers for Contract, Internet Service, Gender, and other customer attributes.
+- KPI cards showing total customers, churned customers, churn rate, and monthly charges.
+- Customer churn analysis across tenure, contract type, payment method, and service categories.
