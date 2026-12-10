@@ -23,6 +23,7 @@ The dataset includes customer demographics, account information, subscribed serv
 - Seaborn
 - Scikit-learn
 - Jupyter Notebook
+- Microsoft Power BI
 
 ## Exploratory Data Analysis
 The analysis revealed several patterns associated with customer churn:
@@ -140,7 +141,6 @@ It highlights how machine learning can support customer retention strategies by 
 - Hyperparameter tuning
 - Testing additional classification algorithms
 - Optimizing classification thresholds using validation data and business costs
-- Building an interactive dashboard
 - Deploying the model as a web application
 
 ## Author
