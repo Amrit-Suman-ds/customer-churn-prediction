@@ -145,3 +145,11 @@ It highlights how machine learning can support customer retention strategies by 
 
 ## Author
 Amrit Suman Mohapatra
+
+## Power BI Dashboard
+
+### Churn Overview
+![Churn Overview](images/churn_overview.png)
+
+### Churn Analysis
+![Churn Analysis](images/churn_analysis.png)
